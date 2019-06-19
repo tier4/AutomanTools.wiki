@@ -1,4 +1,4 @@
-We introduce to install Automan Labeling on local machine with minikube.
+We introduce to install AutomanTools on local machine with minikube.
 
 In the future, we will show you how to deploy GKE, Amazon EKS and AKS
 
@@ -11,11 +11,12 @@ In the future, we will show you how to deploy GKE, Amazon EKS and AKS
 ### Prepare
 In host machine
 * Install vagrant
-* Git clone automan
+* Git clone AutomanTools
 
 ### Provision of Infrastructure
 ```
-cd automan/setup/vagrant
+git clone git@github.com:tier4/AutomanTools.git
+cd AutomanTools/setup/vagrant
 vagrant up
 ```
 
@@ -28,9 +29,12 @@ vagrant ssh
 In virtual machine
 ```
 mkdir ~/kube && cd ~/kube
-git clone <automan>,<automan-rosbag-analyzer>,<automan-rosbag-extractor>,<automan-annotation-archiver>
+git clone git@github.com:tier4/AutomanTools.git
+git clone git@github.com:tier4/automan-rosbag-analyzer.git
+git clone git@github.com:tier4/automan-rosbag-extractor.git
+git clone git@github.com:tier4/automan-annotation-archiver.git
 
-cd ~/kube/automan
+cd ~/kube/AutomanTools
 sudo docker build -t automan-labeling-app .
 
 cd ~/kube/automan-rosbag-analyzer
@@ -65,7 +69,7 @@ kubectl proxy --address=0.0.0.0 --accept-hosts='.*'
 
 [terminal3]
 ```
-cd ~/kube/automan/
+cd ~/kube/AutomanTools/
 sh bin/deploy.sh
 ```
 
