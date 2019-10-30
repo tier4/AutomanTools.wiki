@@ -14,6 +14,13 @@ In a future patch, semi-automated labeling function uses a deep neural network a
 * Manage simple permissions
 * Label 2D and 3D objects
 
+## Roadmap
+|Date  |Feature  |Description  |
+|---|---|---|
+|2019.12  |Object Tracking  |Manage instance id through multiple frames  |
+|2020.01  |Conflict Prevention |Prevent to edit the same frame with multiple labelers simultaneously  |
+|2020.02  |Auto Labeling (Sample)  |Label objects automatically  |
+
 
 ## Users Guide
 
