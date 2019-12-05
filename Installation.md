@@ -7,7 +7,7 @@ In the future, we will show you how to deploy GKE, Amazon EKS and AKS
 * RAM: 4GB
 * Disk: 30GB
 
-## Ansible
+## Provisioning
 
 ### Install ansible
 
@@ -37,7 +37,7 @@ vagrant up
 vagrant ssh
 ```
 
-## Change user
+### Change user
 
 ```
 su automan
@@ -45,7 +45,7 @@ su automan
 - `ansible-playbook` created new user
 - default password: `automan`
 
-## Prepare Docker Images
+### Prepare Docker Images
 
 ```
 mkdir ~/kube && cd ~/kube
