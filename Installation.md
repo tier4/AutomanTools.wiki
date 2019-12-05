@@ -7,7 +7,7 @@ In the future, we will show you how to deploy GKE, Amazon EKS and AKS
 * RAM: 4GB
 * Disk: 30GB
 
-## Provisioning
+## Provision
 
 ```
 mkdir ~/kube && cd ~/kube
@@ -58,7 +58,7 @@ cd ~/kube/automan-annotation-archiver
 docker build -t automan-annotation-archiver .
 ```
 
-## Deploy
+## Launch
 
 ### Setup dashboard
 ```
@@ -80,15 +80,15 @@ cd ~/kube/AutomanTools/
 sh bin/deploy.sh
 ```
 
-## Access
+### Access
 
-### Automan (labeling tool)
+#### Automan (labeling tool)
 
 ```
 http://<AUTOMAN_URL>:30080/
 ```
 
-### Kubernetes dashboard
+#### Kubernetes dashboard
 
 ```
 http://<AUTOMAN_URL>:8001/api/v1/namespaces/kubernetes-dashboard/services/http:kubernetes-dashboard:/proxy/
