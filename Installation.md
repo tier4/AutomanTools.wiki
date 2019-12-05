@@ -9,15 +9,6 @@ In the future, we will show you how to deploy GKE, Amazon EKS and AKS
 
 ## Provisioning
 
-### Install ansible
-
-```
-sudo apt update
-sudo apt -y install software-properties-common && \
-sudo apt-add-repository --yes --update ppa:ansible/ansible && \
-sudo apt -y install ansible
-```
-
 ### Clone AutomanTools & run ansible-playbook
 
 ```
@@ -27,7 +18,12 @@ cd ~/kube/AutomanTools/setup/vagrant
 ```
 
 #### Local Host
+
 ```
+sudo apt update
+sudo apt -y install software-properties-common && \
+sudo apt-add-repository --yes --update ppa:ansible/ansible && \
+sudo apt -y install ansible
 ansible-playbook -i localhost automan-labeling.yaml
 ```
 
