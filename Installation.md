@@ -9,8 +9,6 @@ In the future, we will show you how to deploy GKE, Amazon EKS and AKS
 
 ## Provisioning
 
-### Clone AutomanTools & run ansible-playbook
-
 ```
 mkdir ~/kube && cd ~/kube
 git clone https://github.com/tier4/AutomanTools.git
