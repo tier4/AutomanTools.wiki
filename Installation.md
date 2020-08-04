@@ -27,6 +27,7 @@ ansible-playbook -i localhost automan-labeling.yaml
 
 #### Vagrant
 ```
+vagrant plugin install vagrant-disksize
 vagrant up
 vagrant ssh
 ```
@@ -85,6 +86,7 @@ sh bin/deploy.sh
 #### Automan (labeling tool)
 
 ```
+# <AUTOMAN_URL>: vagrant default ip addr is 192.168.33.33
 http://<AUTOMAN_URL>:30080/
 ```
 
