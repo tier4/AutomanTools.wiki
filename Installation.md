@@ -47,6 +47,8 @@ mkdir ~/kube && cd ~/kube
 git clone https://github.com/tier4/AutomanTools.git
 git clone https://github.com/tier4/automan-rosbag-analyzer.git
 git clone https://github.com/tier4/automan-rosbag-extractor.git
+git clone https://github.com/tier4/automan-rosbag2-analyzer.git
+git clone https://github.com/tier4/automan-rosbag2-extractor.git
 git clone https://github.com/tier4/automan-annotation-archiver.git
 
 cd ~/kube/AutomanTools
@@ -55,6 +57,10 @@ cd ~/kube/automan-rosbag-analyzer
 docker build -t automan-rosbag-analyzer .
 cd ~/kube/automan-rosbag-extractor
 docker build -t automan-rosbag-extractor .
+cd ~/kube/automan-rosbag2-analyzer
+docker build -t automan-rosbag2-analyzer .
+cd ~/kube/automan-rosbag2-extractor
+docker build -t automan-rosbag2-extractor .
 cd ~/kube/automan-annotation-archiver
 docker build -t automan-annotation-archiver .
 ```
